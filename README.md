@@ -429,7 +429,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 For issues and questions:
 - Open an issue on [GitHub](https://github.com/10abdulmoid/NEXI/issues)
-- Contact: [Your Email]
+- Contact: 10abdulmoid@gmail.com
+- 
 
 ---
 
