@@ -1,0 +1,8 @@
+opencv-python==4.8.1.78
+boto3==1.28.85
+ultralytics==8.0.196
+twilio==8.10.0
+torch>=2.0.0
+torchvision>=0.15.0
+python-dotenv==1.0.0
+numpy>=1.24.0
